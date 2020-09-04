@@ -2,4 +2,4 @@ For this lab I configured my personal network on the cyber.local network. For th
 
 Some useful terms from this lab:
 
-[pfSense](https://www.pfsense.org) pfSense is a very popular open source firewall that you can use for networks.
+[pfSense](https://www.pfsense.org) is a very popular open source firewall that you can use for networks.
