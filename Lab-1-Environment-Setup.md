@@ -3,3 +3,5 @@ For this lab I configured my personal network on the cyber.local network. For th
 Some useful terms from this lab:
 
 [pfSense](https://www.pfsense.org) is a very popular open source firewall that you can use for networks.
+[Tracert](https://support.microsoft.com/en-us/help/314868/how-to-use-tracert-to-troubleshoot-tcp-ip-problems-in-windows) is a command within Windows used trace the route a packet takes from one IP address to another and it shows you all the "stops" on the way to its destination
+[Powershell](https://docs.microsoft.com/en-us/powershell/scripting/overview?view=powershell-7) is a tool within Windows that is essentially a better version of command line that can be used for scripting along with all the standard command lines commands.
