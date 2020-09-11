@@ -8,4 +8,8 @@ Adding a DNS record for the controller required me to open up he DNS manager in 
 
 Once inside of the DNS manager I added a new Reverse Lookup Zone to allow myself to add a Forward Lookup Zone for my firewall so I can successfully ping it form the domain controller.
 
+Creating and adding a user profile to the domain controller as an admin was done by navigating to the Active Directory menu for the server and then under the "Users" tab, adding a new user. Once I added the new user, I added it to the Domain Admins group.
+
+![image](https://user-images.githubusercontent.com/70775749/92962923-ae250480-f43f-11ea-8cbb-bc03b6a5f9f6.png)
+
 
