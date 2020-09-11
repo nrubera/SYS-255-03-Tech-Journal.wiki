@@ -16,4 +16,7 @@ After adding the DNS Zones it allowed me to use nslookup for my DNS server which
 
 ![image](https://user-images.githubusercontent.com/70775749/92963327-428f6700-f440-11ea-84e8-628937de58a4.png)
 
+Once I was on my Windows workstation, I was able to change the name of the system to match what I have in my domain controller and from there I was able to join the domain from my Windows system.
+
+![image](https://user-images.githubusercontent.com/70775749/92964382-fcd39e00-f441-11ea-88a8-2c227990dfa6.png)
 
