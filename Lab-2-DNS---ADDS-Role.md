@@ -1,1 +1,1 @@
-t
+For this lab, I setup and configured a domain server for my network.
