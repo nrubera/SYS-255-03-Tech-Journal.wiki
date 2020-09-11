@@ -12,4 +12,8 @@ Creating and adding a user profile to the domain controller as an admin was done
 
 ![image](https://user-images.githubusercontent.com/70775749/92962923-ae250480-f43f-11ea-8cbb-bc03b6a5f9f6.png)
 
+After adding the DNS Zones it allowed me to use nslookup for my DNS server which gave me the full name of my pfSense firewall.
+
+![image](https://user-images.githubusercontent.com/70775749/92963327-428f6700-f440-11ea-84e8-628937de58a4.png)
+
 
