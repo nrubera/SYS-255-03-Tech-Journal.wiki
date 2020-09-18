@@ -1,3 +1,7 @@
 In the lab for this week I configured and cabled in my DHCP box running on CentOS (Linux). I first had to configure my addresses in the box to make it fully connect to my network. I also made my own user for the box so I don't have to use the root user. Once all the addresses were setup, I tested the connection by pinging Google.com, my pfSense firewall , and my domain controller.
 
 ![image](https://user-images.githubusercontent.com/70775749/93630873-b5f12580-f9b8-11ea-8f81-704f6eb618ca.png)
+
+I then added the DHCP box into the DNS zone on my domain controller to allow me to ping the DHCP box by name rather than just IP.
+
+![image](https://user-images.githubusercontent.com/70775749/93631906-67dd2180-f9ba-11ea-895f-383fbb2fbafb.png)
