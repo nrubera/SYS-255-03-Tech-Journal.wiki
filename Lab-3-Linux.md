@@ -9,3 +9,10 @@ I then added the DHCP box into the DNS zone on my domain controller to allow me 
 ![image](https://user-images.githubusercontent.com/70775749/93775653-b247e380-fbf0-11ea-8964-382985a738f7.png)
 
 Using the ssh command in Powershell allowed me to remotely access my DHCP box on my network, I was also able to send commands to it from the remote access point.
+
+**Useful Commands for Linux**
+History: "history | -n (num)" is used to list an x amount of recent commands run on the machine
+Ls: "ls -1" is used to list files and directories on the machine
+History D: "history -d (line)" is used to delete a specific line(s) in the bash history
+History C: "history -c" is used to delete the entire bash history
+
