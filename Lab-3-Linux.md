@@ -7,4 +7,5 @@ I then added the DHCP box into the DNS zone on my domain controller to allow me 
 ![image](https://user-images.githubusercontent.com/70775749/93631906-67dd2180-f9ba-11ea-895f-383fbb2fbafb.png)
 
 ![image](https://user-images.githubusercontent.com/70775749/93775653-b247e380-fbf0-11ea-8964-382985a738f7.png)
+
 Using the ssh command in Powershell allowed me to remotely access my DHCP box on my network, I was also able to send commands to it from the remote access point.
