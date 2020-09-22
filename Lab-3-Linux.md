@@ -1,4 +1,4 @@
-In the lab for this week I configured and cabled in my DHCP box running on CentOS (Linux). I first had to configure my addresses in the box to make it fully connect to my network. To do this I first had to type in the command "nmtui" to get the GUI for editing IP addresses up. Once I had that screen up I pressed "Edit Connection" and then selected my Ethernet. Then you just plug in the IPs you need to by navigating with arrow keys and arrow keys.
+In the lab for this week I configured and cabled in my DHCP box running on CentOS (Linux). I first had to configure my addresses in the box to make it fully connect to my network. To do this I first had to type in the command "nmtui" to get the GUI for editing IP addresses up. Once I had that screen up I pressed "Edit Connection" and then selected my Ethernet. Then you just plug in the IPs you need to by navigating with arrow keys and tab.
 
 ![image](https://user-images.githubusercontent.com/70775749/93911600-9a479100-fcd0-11ea-99c8-c6a0cbe4764a.png)
 
