@@ -9,3 +9,7 @@ This is the config file for the secure SSH connection to my DHCP box from my dom
 Next up was to configure DHCP services, for this I had to use the sudo -i command to create a new config file for the service. Once I created the file I edited it using the nano text editor due to the fact that I kept running into an error when trying to use vi. I configured all the addresses for the DHCP server. Once I made my changes to the file I pressed Ctrl and X to exit the editor and was prompted to save and pressed "y" to do so.
 
 ![image](https://user-images.githubusercontent.com/70775749/94472919-776a2080-0199-11eb-930f-8eea6741fdff.png)
+
+When you edit a service you always want to restart it for the changes to take effect. I did that on the new dhcp service and I also checked the status of it after starting the service.
+
+![image](https://user-images.githubusercontent.com/70775749/94473511-41796c00-019a-11eb-8568-e7cb56c64a90.png)
