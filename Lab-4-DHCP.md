@@ -5,3 +5,7 @@ This week, my main goal was to establish a way to securely SSH into my DHCP box.
 This is the config file for the secure SSH connection to my DHCP box from my domain controller. When you initiate the connection and it is established you will be prompted to login using a username and password as shown below.
 
 ![image](https://user-images.githubusercontent.com/70775749/94471710-9c5d9400-0197-11eb-941c-55c593b9c383.png)
+
+Next up was to configure DHCP services, for this I had to use the sudo -i command to create a new config file for the service. Once I created the file I edited it using the nano text editor due to the fact that I kept running into an error when trying to use vi. I configured all the addresses for the DHCP server.
+
+![image](https://user-images.githubusercontent.com/70775749/94472919-776a2080-0199-11eb-930f-8eea6741fdff.png)
