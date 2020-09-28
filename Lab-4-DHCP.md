@@ -13,3 +13,11 @@ Next up was to configure DHCP services, for this I had to use the sudo -i comman
 When you edit a service you always want to restart it for the changes to take effect. I did that on the new dhcp service and I also checked the status of it after starting the service.
 
 ![image](https://user-images.githubusercontent.com/70775749/94473511-41796c00-019a-11eb-8568-e7cb56c64a90.png)
+
+I then had to add the new service to the firewall to give it permissions to allow incoming DHCP requests. Without giving it firewall permissions it would not work properly if at all.
+
+![image](https://user-images.githubusercontent.com/70775749/94474124-3115c100-019b-11eb-94b4-727517673097.png)
+
+Changing the IPv4 settings on my Windows workstation to automatically obtain addresses changed the IP address to one given by the DHCP server on a temporary lease, creating a dynamic IP address.
+
+![image](https://user-images.githubusercontent.com/70775749/94474914-5ce57680-019c-11eb-8c1f-c86d33ac41e4.png)
