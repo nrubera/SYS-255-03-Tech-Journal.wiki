@@ -6,6 +6,6 @@ This is the config file for the secure SSH connection to my DHCP box from my dom
 
 ![image](https://user-images.githubusercontent.com/70775749/94471710-9c5d9400-0197-11eb-941c-55c593b9c383.png)
 
-Next up was to configure DHCP services, for this I had to use the sudo -i command to create a new config file for the service. Once I created the file I edited it using the nano text editor due to the fact that I kept running into an error when trying to use vi. I configured all the addresses for the DHCP server.
+Next up was to configure DHCP services, for this I had to use the sudo -i command to create a new config file for the service. Once I created the file I edited it using the nano text editor due to the fact that I kept running into an error when trying to use vi. I configured all the addresses for the DHCP server. Once I made my changes to the file I pressed Ctrl and X to exit the editor and was prompted to save and pressed "y" to do so.
 
 ![image](https://user-images.githubusercontent.com/70775749/94472919-776a2080-0199-11eb-930f-8eea6741fdff.png)
