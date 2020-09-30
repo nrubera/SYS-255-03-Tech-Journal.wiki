@@ -3,3 +3,7 @@ Changing Linux file permissions is useful and fairly easy to do. In this instanc
 ![image](https://user-images.githubusercontent.com/70775749/94706510-46602c00-0310-11eb-925b-2514a9bf04fd.png)
 
 ![image](https://user-images.githubusercontent.com/70775749/94706552-54ae4800-0310-11eb-93c2-d05dfcca8764.png)
+
+Once the groups are created, you must add users to the groups. This can be done with the following command:
+
+![image](https://user-images.githubusercontent.com/70775749/94706717-8d4e2180-0310-11eb-8b32-ea405981cff5.png)
