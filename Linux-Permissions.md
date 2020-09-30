@@ -12,4 +12,9 @@ To change the group that owns a directory you would use this command, for this e
 
 ![image](https://user-images.githubusercontent.com/70775749/94706987-e4ec8d00-0310-11eb-81b2-665e7ed45e69.png)
 
+Changing what permissions a group has in a directory can be done with the following command:
+
+![image](https://user-images.githubusercontent.com/70775749/94707721-c4710280-0311-11eb-88ad-8c9a61dac2de.png)
+
+The "g" in this instance stands for gorup and the letter after the "+" stands for what permissions that you want to change w = write r = read x = execute
 
