@@ -7,3 +7,9 @@ Changing Linux file permissions is useful and fairly easy to do. In this instanc
 Once the groups are created, you must add users to the groups. This can be done with the following command:
 
 ![image](https://user-images.githubusercontent.com/70775749/94706717-8d4e2180-0310-11eb-8b32-ea405981cff5.png)
+
+To change the group that owns a directory you would use this command, for this example it is the management group:
+
+![image](https://user-images.githubusercontent.com/70775749/94706987-e4ec8d00-0310-11eb-81b2-665e7ed45e69.png)
+
+
