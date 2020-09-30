@@ -1,0 +1,5 @@
+Changing Linux file permissions is useful and fairly easy to do. In this instance I had two groups, marketing, and management. I first had to create two groups, one for marketing and one for management. 
+
+![image](https://user-images.githubusercontent.com/70775749/94706510-46602c00-0310-11eb-925b-2514a9bf04fd.png)
+
+![image](https://user-images.githubusercontent.com/70775749/94706552-54ae4800-0310-11eb-93c2-d05dfcca8764.png)
