@@ -2,8 +2,8 @@ The assessment in Week 6 will consist of me rebuilding my current network form s
 
 **Configure a firewall**
 
-**Configure a firewall**
+**Domain Controller**
 
-**Configure a firewall**
+**DHCP Server**
 
 **Join a workstation to the domain and network via DHCP**
