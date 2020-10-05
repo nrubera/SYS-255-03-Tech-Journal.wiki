@@ -13,3 +13,5 @@ The netmask is 255.255.255.0
 DHCP and ADDS can be built in parallel
 
 **Join a workstation to the domain and network via DHCP**
+
+Streamline the process to save time when connecting the user to the domain
