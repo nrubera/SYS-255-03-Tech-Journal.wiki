@@ -6,6 +6,8 @@ Allow RFC 1918 on PfSense after configuring
 
 **Domain Controller**
 
+The netmask is 255.255.255.0
+
 **DHCP Server**
 
 DHCP and ADDS can be built in parallel
