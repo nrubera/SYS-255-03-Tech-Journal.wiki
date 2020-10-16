@@ -10,3 +10,6 @@ Then I had to add firewall rules that allowed the file server addons for the ser
 
 ![image](https://user-images.githubusercontent.com/70775749/96296853-f5159500-0fbd-11eb-8710-47dd8621c7c7.png)
 
+To allows all users in the Sales group to access the Sales file share, just add all of the users into the group that has full access to the file share.
+
+![image](https://user-images.githubusercontent.com/70775749/96301502-47a67f80-0fc5-11eb-8839-b6171598284f.png)
