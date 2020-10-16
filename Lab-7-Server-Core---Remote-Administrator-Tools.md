@@ -6,3 +6,7 @@ I then had to add the new file server to the list of servers on my domain contro
 
 ![image](https://user-images.githubusercontent.com/70775749/96294056-c4336100-0fb9-11eb-9ae0-23dd2aefba8a.png)
 
+Then I had to add firewall rules that allowed the file server addons for the serer to work properly in the network.
+
+![image](https://user-images.githubusercontent.com/70775749/96296853-f5159500-0fbd-11eb-8710-47dd8621c7c7.png)
+
