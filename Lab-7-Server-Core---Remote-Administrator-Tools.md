@@ -2,3 +2,7 @@ For this lab I created a file server for my network. This file server uses windo
 
 ![image](https://user-images.githubusercontent.com/70775749/96292928-f3e16980-0fb7-11eb-9485-0312d36cf15a.png)
 
+I then had to add the new file server to the list of servers on my domain controller. To do this I right clicked on all servers and then typed in the name of the file server and added it to the list.
+
+![image](https://user-images.githubusercontent.com/70775749/96294056-c4336100-0fb9-11eb-9ae0-23dd2aefba8a.png)
+
