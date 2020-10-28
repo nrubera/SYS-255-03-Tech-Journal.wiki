@@ -1,0 +1,3 @@
+For this lab, my DHCP server had vanished and I had to come up with a quick fix for this issue to minimize outages on the network. To do this I first had to download and install the DHCP server role for my file server. This allowed my file server to double as the DHCP server for the time being. Once I had that role downloaded and installed on my file server I then had to add a DHCP server manager role to my domain controller in order for me to be able to control my DHCP settings on the file server remotely. Once all of this was done and I created a new scope with the proper ranges all was normal again.
+
+![image](https://user-images.githubusercontent.com/70775749/97468615-e0b98c80-191b-11eb-83a9-8dd2b901b61a.png)
